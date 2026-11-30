@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "fecha": "2026-11-30",
-  "notas": "Primera versión publicada: funciona sin Internet (entregas y rendiciones se sincronizan al volver la señal), cuadro de entrega compacto en Rendición y aviso automático de nuevas versiones.",
-  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.1/TicketsAguasBlancas.apk"
+  "notas": "Ahora se pueden guardar rendiciones sin Internet: quedan en el teléfono y se envían solas al volver la señal. Incluye el ícono para eliminar un solo talonario en Entregas.",
+  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.2/TicketsAguasBlancas.apk"
 }
