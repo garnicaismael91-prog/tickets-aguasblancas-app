@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "fecha": "2026-12-01",
-  "notas": "Revisión de rendiciones del personal (Rechazar y Modificar), campanita para avisar al personal que se presente en el municipio, pendientes destacados y mejoras en Entregas. Además: la sesión ya no se cierra con señal lenta y los avisos funcionan sin Internet.",
-  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.4/TicketsAguasBlancas.apk"
+  "notas": "Avisos con sonido: cuando la administración envía un aviso desde la campanita (por ejemplo, presentarse en la Municipalidad), el teléfono del personal suena, vibra y muestra una notificación.",
+  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.5/TicketsAguasBlancas.apk"
 }
