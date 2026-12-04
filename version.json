@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "fecha": "2026-12-01",
-  "notas": "Avisos con sonido: cuando la administración envía un aviso desde la campanita (por ejemplo, presentarse en la Municipalidad), el teléfono del personal suena, vibra y muestra una notificación.",
-  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.5/TicketsAguasBlancas.apk"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "fecha": "2026-12-04",
+  "notas": "Solo entran las cuentas con nivel de acceso; las rendiciones se cobran al confirmarlas; al personal se le registra el talonario siguiente al rendir uno sin terminar; revisión agrupada por personal con color del talonario; reporte por personal con filtro mensual; supervisores sin edición de entregas.",
+  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.6/TicketsAguasBlancas.apk"
 }
