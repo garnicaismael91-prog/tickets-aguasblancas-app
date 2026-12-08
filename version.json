@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "fecha": "2026-12-04",
-  "notas": "Solo entran las cuentas con nivel de acceso; las rendiciones se cobran al confirmarlas; al personal se le registra el talonario siguiente al rendir uno sin terminar; revisión agrupada por personal con color del talonario; reporte por personal con filtro mensual; supervisores sin edición de entregas.",
-  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.6/TicketsAguasBlancas.apk"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "fecha": "2026-12-08",
+  "notas": "Actualización automática: desde esta versión, los cambios de pantallas y funciones llegan solos, sin instalar nada (se aplican al volver a abrir la app). La versión se ve abajo en la pantalla de acceso.",
+  "apk": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.7/TicketsAguasBlancas.apk"
 }
