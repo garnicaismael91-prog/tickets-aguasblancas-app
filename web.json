@@ -1,9 +1,9 @@
 {
-  "version": 1,
-  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/v1.0.7/pantallas-1.zip",
-  "sha256": "d8de7e43e1c659ea2b0b7bef7e8739dcd2c25bc8f1ee9d22021cc4ba592ddcd1",
-  "tamano": 6088895,
+  "version": 2,
+  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-2/pantallas-2.zip",
+  "sha256": "a582915f2c08d773c6f119049fe0acc97c851fbc3ee71a98c906070084d0327c",
+  "tamano": 6088851,
   "minNativo": 8,
   "fecha": "2026-12-08",
-  "notas": "Actualización automática: desde esta versión, los cambios de pantallas y funciones llegan solos, sin instalar nada (se aplican al volver a abrir la app). La versión se ve abajo en la pantalla de acceso."
+  "notas": "Prueba de actualización en vivo: sin cambios visibles."
 }
