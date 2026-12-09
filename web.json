@@ -1,9 +1,10 @@
 {
-  "version": 2,
-  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-2/pantallas-2.zip",
-  "sha256": "a582915f2c08d773c6f119049fe0acc97c851fbc3ee71a98c906070084d0327c",
-  "tamano": 6088851,
+  "version": 3,
+  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-3/pantallas-3.zip",
+  "sha256": "dff3f0571ee75ba103bb8fc407be37aabdca80ac013421107e8a68f36287258b",
+  "tamano": 6095738,
   "minNativo": 8,
-  "fecha": "2026-12-08",
-  "notas": "Prueba de actualización en vivo: sin cambios visibles."
+  "minEscritorio": 1,
+  "fecha": "2026-12-09",
+  "notas": "Gráficas y estadísticas del personal, informe PDF mensual y semanal del personal, y al eliminar personal con historial se lo quita de las listas y pierde el acceso. Compatible con el programa de Windows."
 }
