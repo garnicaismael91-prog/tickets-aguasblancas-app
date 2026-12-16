@@ -1,10 +1,10 @@
 {
-  "version": 5,
-  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-5/pantallas-5.zip",
-  "sha256": "e7b10481df23a81cb5e27757cede18ed831cfa56b26780483b2e6e4393892db2",
-  "tamano": 6097198,
+  "version": 6,
+  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-6/pantallas-6.zip",
+  "sha256": "39ec233dc020569b95b52958af40274a3f555d94e6327266fd715ecfd65175b4",
+  "tamano": 6097357,
   "minNativo": 8,
   "minEscritorio": 2,
   "fecha": "2026-12-16",
-  "notas": "Con señal débil la app usa enseguida los datos guardados (sin esperar en cada pantalla) y vuelve a probar la conexión al minuto. Mejora del ingreso sin conexión en teléfono y PC."
+  "notas": "En la PC aparece el aviso 'Hay una actualización lista · Actualizar ahora' cuando llega una novedad. Con señal débil se usan enseguida los datos guardados."
 }
