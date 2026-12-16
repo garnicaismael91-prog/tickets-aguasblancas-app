@@ -1,10 +1,10 @@
 {
-  "version": 4,
-  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-4/pantallas-4.zip",
-  "sha256": "391f07bfb57c2df2ebf6d1daeda25c0aed5944e2356e7d39c37ae212ff227e11",
-  "tamano": 6097146,
+  "version": 5,
+  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-5/pantallas-5.zip",
+  "sha256": "e7b10481df23a81cb5e27757cede18ed831cfa56b26780483b2e6e4393892db2",
+  "tamano": 6097198,
   "minNativo": 8,
   "minEscritorio": 2,
   "fecha": "2026-12-16",
-  "notas": "Ingreso sin conexión corregido: con señal débil o sin Internet real ya no queda esperando y entra con la contraseña guardada en el equipo; no cierra la sesión si falta la copia del nivel de acceso. Exportación a SIAM (en el teléfono se comparte el archivo)."
+  "notas": "Con señal débil la app usa enseguida los datos guardados (sin esperar en cada pantalla) y vuelve a probar la conexión al minuto. Mejora del ingreso sin conexión en teléfono y PC."
 }
