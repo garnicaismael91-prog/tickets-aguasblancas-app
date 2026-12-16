@@ -1,10 +1,10 @@
 {
-  "version": 3,
-  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-3/pantallas-3.zip",
-  "sha256": "dff3f0571ee75ba103bb8fc407be37aabdca80ac013421107e8a68f36287258b",
-  "tamano": 6095738,
+  "version": 4,
+  "url": "https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pantallas-4/pantallas-4.zip",
+  "sha256": "391f07bfb57c2df2ebf6d1daeda25c0aed5944e2356e7d39c37ae212ff227e11",
+  "tamano": 6097146,
   "minNativo": 8,
-  "minEscritorio": 1,
-  "fecha": "2026-12-09",
-  "notas": "Gráficas y estadísticas del personal, informe PDF mensual y semanal del personal, y al eliminar personal con historial se lo quita de las listas y pierde el acceso. Compatible con el programa de Windows."
+  "minEscritorio": 2,
+  "fecha": "2026-12-16",
+  "notas": "Ingreso sin conexión corregido: con señal débil o sin Internet real ya no queda esperando y entra con la contraseña guardada en el equipo; no cierra la sesión si falta la copia del nivel de acceso. Exportación a SIAM (en el teléfono se comparte el archivo)."
 }
