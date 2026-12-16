@@ -1,8 +1,8 @@
-version: 1.0.1
+version: 1.0.2
 files:
-  - url: https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pc/TicketsAguasBlancas-PC.exe
-    sha512: xoZHo7aiirnFdr4zobHZA1h979i/BtoO3//KZuKo4mPItpO3TbQ9Xpt4MrronSvyA53hAAvY5hA+DXeRKSWj0g==
-    size: 128349693
-path: https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pc/TicketsAguasBlancas-PC.exe
-sha512: xoZHo7aiirnFdr4zobHZA1h979i/BtoO3//KZuKo4mPItpO3TbQ9Xpt4MrronSvyA53hAAvY5hA+DXeRKSWj0g==
-releaseDate: '2026-12-09T15:12:16.467Z'
+  - url: https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pc/TicketsAguasBlancas-PC-1.0.2.exe
+    sha512: CcxbedTQwYny1i4FmczZUAvVdePdogzcgRyu+gduw9KnGRYtva4l43yZfLlEJFtketAHyjdJj1G21JUZzUPutw==
+    size: 128351899
+path: https://github.com/garnicaismael91-prog/tickets-aguasblancas-app/releases/download/pc/TicketsAguasBlancas-PC-1.0.2.exe
+sha512: CcxbedTQwYny1i4FmczZUAvVdePdogzcgRyu+gduw9KnGRYtva4l43yZfLlEJFtketAHyjdJj1G21JUZzUPutw==
+releaseDate: '2026-12-16T17:22:12.119Z'
